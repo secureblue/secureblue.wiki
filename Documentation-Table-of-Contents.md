@@ -1,5 +1,3 @@
-# Documentation Table of Contents
-
 1. [Readme](README.md)
 
 2. [Installation](README.md#installation)
