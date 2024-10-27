@@ -36,7 +36,6 @@ nvidia-drm.fbdev=1
 
 ## No-IOMMU<sup>*</sup>
 ```
-nouveau.config=NvGspRm=1
 intel_iommu=off
 amd_iommu=off
 ```
