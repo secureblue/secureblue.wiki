@@ -16,7 +16,7 @@
 | Architecture     | Drivers         | Kargs                                           |
 |------------------|-----------------|-------------------------------------------------|
 | Ada Lovelace     | nvidia-open     |     Standard<sup>‡</sup>                        |
-| Ampere           | nouveau         |     No-IOMMU<sup>*</sup> + GSP<sup>⸸</sup>      |
+| Ampere           | nouveau         |     Standard<sup>‡</sup>                        |
 | Turing           | nouveau         |     No-IOMMU<sup>*</sup> + GSP<sup>⸸</sup>      |
 | Volta            | nvidia (closed) |     Standard<sup>‡</sup>                        |
 | Pascal           | nvidia (closed) |     Standard<sup>‡</sup>                        |
