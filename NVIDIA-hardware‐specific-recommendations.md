@@ -17,7 +17,7 @@
 |------------------|-----------------|-------------------------------------------------|
 | Ada Lovelace     | nvidia-open     |     Standard<sup>‡</sup>                        |
 | Ampere           | nvidia-open     |     Standard<sup>‡</sup>                        |
-| Turing           | nouveau         |     No-IOMMU<sup>*</sup> + GSP<sup>⸸</sup>      |
+| Turing           | nouveau         |     GSP<sup>⸸</sup>                             |
 | Volta            | nvidia (closed) |     Standard<sup>‡</sup>                        |
 | Pascal           | nvidia (closed) |     Standard<sup>‡</sup>                        |
 | Maxwell          | nvidia (closed) |     Standard<sup>‡</sup>                        |
